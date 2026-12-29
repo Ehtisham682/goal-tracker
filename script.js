@@ -25,7 +25,7 @@ const allQuotes = [
 	"Raise the bar by completing your goals!",
 	"Well begun is half done",
 	"Just a step away, keep going!",
-	"You just completed all the gaols :D",
+	"You just completed all the goals :D",
 ];
 
 let goalCount = Object.values(allGoals).filter((goal) => goal.completed).length;
